@@ -91,6 +91,14 @@ while i < time
    iterate(inputdir, outputdir);
    i = i + 1      
 ```
+##### 3. Map节点
+```C
+//value = name \t pr  \t edgelist
+map(key, value)
+{
+    
+}
+```
 #### 五. 社区发现
 
 #### 六. 结果展示
