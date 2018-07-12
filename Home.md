@@ -84,7 +84,13 @@ PR(A) = 1-d + d * Σ(PR(Ai) * W(Ai, A))  d取0.85
 ```
 {Ai}是所有A的前驱节点集合，也就是它的所有相邻节点，求和就是计算它所有邻接点对它的PageRank贡献值，为了解决排名下沉和排名泄漏的问题，采用随机浏览模型。
 ##### 2. 这是一个迭代的过程，每个节点的PageRank初始值设为 1.0， 用迭代次数作为判断迭代终止的条件，以上一轮迭代的输出作为下一轮的输入
-
+```C
+while i < time
+   inputdir = dir + "/iter" + String.valueOf(i - 1);
+   outputdir = dir + "/iter" + i;
+   iterate(inputdir, outputdir);
+   i = i + 1      
+```
 #### 五. 社区发现
 
 #### 六. 结果展示
