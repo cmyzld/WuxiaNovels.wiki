@@ -117,6 +117,12 @@ reduce(key, [value])
      emit(key, (pagerank list))
 }
 ```
+##### 5. 结果排序
+我们希望对PageRank的输出结果按PageRank值进行降序排序，优先查看影响力更大的人物。
+```C
+
+```
+
 #### 五. 社区发现
 
 #### 六. 结果展示
