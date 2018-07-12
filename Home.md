@@ -93,8 +93,7 @@ while i < time
 ```
 ##### 3. Map节点
 ```C
-//value = name \t pr  \t edgelist
-map(key, value)
+map(key, value = <name pr name1,w1;name2,w2;...;namen,wn>)
 {
     
 }
