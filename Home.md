@@ -118,11 +118,14 @@ reduce(key, [value])
 }
 ```
 ##### 5. 结果排序
-我们希望对PageRank的输出结果按PageRank值进行降序排序，优先查看影响力更大的人物。
+我们希望对PageRank的输出结果按PageRank值进行降序排序，优先查看影响力更大的人物。这可以利用MapReduce的自动按key排序功能来完成：
 ```C
-
+map(key, <name pr list>)
+{
+    emit(pr, name) (将pr作为key，在进入reduce节点之前就会按pr进行排序)
+}
 ```
-
+但是MapReduce的排序功能默认是升序排序的，因此我们需要为排序任务设置一个comparator
 #### 五. 社区发现
 
 #### 六. 结果展示
