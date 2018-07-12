@@ -105,6 +105,17 @@ map(key, value = <name pr [name1,w1;name2,w2;...;namen,wn]>)
 Reduce节点的输入有两种，对于一个顶点A， 一种是它所有邻接点PageRank贡献值(type 1)，一种是它的邻接表(type 2)；在reduce节点中，我们需要将这两种键值对进行统计，拼在一起，成为最终的输出。
 ```C
 reduce(key, [value])
+{
+    list = empty
+    pagerank = 0
+    for each item in value
+        if 是邻接点的贡献值 
+           pagerank = pagerank + item
+        else
+           list = item
+     pagerank = 1-d + d * pagerank
+     emit(key, (pagerank list))
+}
 ```
 #### 五. 社区发现
 
