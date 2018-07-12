@@ -118,14 +118,14 @@ reduce(key, [value])
 }
 ```
 ##### 5. 结果排序
-我们希望对PageRank的输出结果按PageRank值进行降序排序，优先查看影响力更大的人物。这可以利用MapReduce的自动按key排序功能来完成：
+###### (1). 我们希望对PageRank的输出结果按PageRank值进行降序排序，优先查看影响力更大的人物。这可以利用MapReduce的自动按key排序功能来完成：
 ```C
 map(key, <name pr list>)
 {
     emit(pr, name) (将pr作为key，在进入reduce节点之前就会按pr进行排序)
 }
 ```
-但是MapReduce的排序功能默认是升序排序的，因此我们需要为排序任务设置一个comparator，自定义比较规则：
+###### (2). 但是MapReduce的排序功能默认是升序排序的，因此我们需要为排序任务设置一个comparator，自定义比较规则：
 ```C
 class Comparator{
     compare(a, b) {   //重载比较函数
