@@ -8,12 +8,14 @@
 * 输入：未分词的金庸小说集
 * 输出：带边权的人物同现关系图邻接表
 ```C
-1. map节点
+1. Map
 map(key, value)
 {
      //分词，获得段落中所有人名
      nameSet = getNames(value)
-     for all pair (name1, name2) in nameSet
+     //这些人名中任意两个之间都有一条边，逻辑上虽是无向图，但得按有向图表示
+     // a和b之间有边意味着存在(a, b)和(b, a)两条边
+     for all pair (name1, name2) in nameSet 
          emit(<name1, name2>, 1)
 }
 2. combiner
