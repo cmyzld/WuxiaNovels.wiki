@@ -47,12 +47,12 @@ reduce的输入是<(source,dest), [a, b, c, ...]>， 也就是两个顶点之间
 ```C
 Wi = Ai/(A1 + A2 + ... + An)
 ```
-经过Patition的处理，相同source的边相邻的输入reduce节点：
+经过Patition的处理，相同source的边相邻的输入reduce节点, 我们需要存下每一个目的顶底以及与源节点的重边数
 ```C
-<(source,dest1), [a1, b1, c1, ...]> 
-<(source,dest2), [a2, b2, c2, ...]> 
+<(source,dest1), [a1, b1, c1, ...]>  -> (dest1, num1)
+<(source,dest2), [a2, b2, c2, ...]>  -> (dest2, num2)
 ...
-<(source,destn), [an, bn, cn, ...]> 
+<(source,destn), [an, bn, cn, ...]>  -> (destn, numn)
 ```
 在得到以上所有和source关联的顶点信息之后，才能输出<source, [dest1, w1; dest2, w2; ...]>的结果
 ```C
