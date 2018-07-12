@@ -50,10 +50,11 @@ Wi = Ai/(A1 + A2 + ... + An)
 经过Patition的处理，相同source的边相邻的输入reduce节点：
 ```C
 <(source,dest1), [a1, b1, c1, ...]> 
-<(source,dest2), [a2, b2, c2, ...]> </br>
+<(source,dest2), [a2, b2, c2, ...]> 
 ...
-<(source,destn), [an, bn, cn, ...]> </br>
+<(source,destn), [an, bn, cn, ...]> 
 ```
+在得到以上所有和source关联的顶点信息之后，才能输出<source, [dest1, w1; dest2, w2; ...destn, wn]>的结果
 ```C
 
 ```
