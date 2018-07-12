@@ -125,7 +125,15 @@ map(key, <name pr list>)
     emit(pr, name) (将pr作为key，在进入reduce节点之前就会按pr进行排序)
 }
 ```
-但是MapReduce的排序功能默认是升序排序的，因此我们需要为排序任务设置一个comparator
+但是MapReduce的排序功能默认是升序排序的，因此我们需要为排序任务设置一个comparator，自定义比较规则：
+```C
+class Comparator{
+    compare(a, b) {   //重载比较函数
+        return -super.compare(a, b);
+    }
+}
+
+```
 #### 五. 社区发现
 
 #### 六. 结果展示
