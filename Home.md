@@ -139,3 +139,6 @@ class Comparator{
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
+##### 结论
+* 图中节点大约被染色为10-11个块，每个块对应一本书。其中缺失了3-4块，我想原因可能是人物与其它书交集较高，被归为同一类，如射雕英雄传和神雕侠侣。
+* 有些书如鹿鼎记和笑傲江湖、倚天屠龙记等是有绝对主角的，可以看出韦小宝、张无忌和令狐冲等人在同一个community中的影响力之大。而如书剑恩仇录就不那么明显。
