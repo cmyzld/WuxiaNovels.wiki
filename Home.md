@@ -76,6 +76,7 @@ reduce(<source, dest>, [values])
      totalEdges = totalEdges + sum
 }
 ```
+到此为止，人物共现关系图构建完成，以人为顶点，共现关系作为边，边权值反映共现次数，以邻接表表示，将作为PageRank和社区发现的输入
 #### 四. 计算PageRank
 
 #### 五. 社区发现
