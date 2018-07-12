@@ -33,13 +33,18 @@ reduce(key, value[...])
 ```
 ##### 3. Patitioner
 因为map节点输出的key是两个名字(<name1,name2>)拼接，但我们得保证第一个名字相同的<key,value>对被发到同一个reduce
-节点，所以需要重写Patition，取出key中的第一个部分
+节点，所以需要重写Patition，取出key中的第一个部分，按第一部分进行分区
 ```C
 getPartition(<name1, name2>, value, ...) 
 {
-    //按第一个名字分区，保证将第一个名字相同的划分到同一个reduce节点
     return super.getPartition(name1, value, ...) 
 }
+```
+##### 4. Reduce
+```C
+reduce的输入是<(source,dest), [a, b, c, ...]>， 也就是两个顶点之间的边数的列表，这里是重边，在reduce节点中我们
+需要进行统计，将其归一化为一条带权边。
+
 ```
 #### 四. 计算PageRank
 
