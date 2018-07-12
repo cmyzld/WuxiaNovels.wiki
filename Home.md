@@ -132,8 +132,8 @@ class Comparator{
         return -super.compare(a, b);
     }
 }
-
 ```
+###### (3). 不需要reduce， 直接输出即可
 #### 五. 社区发现
 
 #### 六. 结果展示
