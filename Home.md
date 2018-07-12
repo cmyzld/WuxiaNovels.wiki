@@ -48,10 +48,10 @@ reduce的输入是<(source,dest), [a, b, c, ...]>， 也就是两个顶点之间
 Wi = Ai/(A1 + A2 + ... + An)
 ```
 经过Patition的处理，相同source的边相邻的输入reduce节点：
-<(source,dest1), [a1, b1, c1, ...]>
-<(source,dest2), [a2, b2, c2, ...]>
+<(source,dest1), [a1, b1, c1, ...]> </br>
+<(source,dest2), [a2, b2, c2, ...]> </br>
 ...
-<(source,destn), [an, bn, cn, ...]>
+<(source,destn), [an, bn, cn, ...]> </br>
 
 ```C
 
