@@ -137,4 +137,5 @@ class Comparator{
 #### 五. 社区发现
 
 #### 六. 结果展示
-![Alt text](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
+![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
+![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
