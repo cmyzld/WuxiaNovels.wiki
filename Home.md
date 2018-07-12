@@ -58,18 +58,21 @@ Wi = Ai/(A1 + A2 + ... + An)
 ```C
 lastSource = nil //初始化为一个无意义的名字
 edgeList = empty    
-totalEdges = 0
+totalEdges = 0   //从lastSource出发的所有边总数
 reduce(<source, dest>, [values])
 {
      if source != lastSource
         if lastSource != nil
-      
+           for each edge in edgeList
+                edge.num = edge.num / totalEdges
+           emit(lastSource, <pr_init, edgeList>)
         lastSource = source
      sum = sumOf(values)  
      if dest is in edgeList
           edgeList[dest] += sum
      else
           edgeList.insert(dest, sum)
+     totalEdges = totalEdges + sum
 }
 ```
 #### 四. 计算PageRank
