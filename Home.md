@@ -31,7 +31,9 @@ reduce(key, value[...])
      emit(key, sum)
 }
 ```
-3. Patitioner
+##### 3. Patitioner
+因为map节点输出的key是两个名字(<name1,name2>)拼接，但我们得保证第一个名字相同的<key,value>对被发到同一个reduce
+节点，所以需要重写Patition，取出key中的第一个部分
 ```C
 getPartition(<name1, name2>, value, ...) 
 {
