@@ -7,8 +7,8 @@
 #### 三. 预处理
 * 输入：未分词的金庸小说集
 * 输出：带边权的人物同现关系图邻接表
+1. Map节点，分析文本，输出所有的边
 ```C
-1. Map
 map(key, value)
 {
      //分词，获得段落中所有人名
@@ -18,6 +18,8 @@ map(key, value)
      for all pair (name1, name2) in nameSet 
          emit(<name1, name2>, 1)
 }
+```
+...
 2. Combiner 
 reduce(key, value[...])
 {
