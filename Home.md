@@ -22,6 +22,7 @@ map(key, value)
 }
 ```
 ##### 2. Combiner 
+```C
 reduce(key, value[...])
 {
      sum = 0
@@ -29,7 +30,9 @@ reduce(key, value[...])
          sum = sum + val
      emit(key, sum)
 }
+```
 3. Patitioner
+```C
 getPartition(<name1, name2>, value, ...) 
 {
     //按第一个名字分区，保证将第一个名字相同的划分到同一个reduce节点
