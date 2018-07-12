@@ -95,7 +95,9 @@ while i < time
 ```C
 map(key, value = <name pr name1,w1;name2,w2;...;namen,wn>)
 {
-    
+    for i = 1 to n
+       emit(namei, pr * wi)
+    emit(name, [name1,w1;name2,w2;...;namen,wn])
 }
 ```
 #### 五. 社区发现
