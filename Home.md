@@ -63,9 +63,10 @@ reduce(<source, dest>, [values])
 {
      if source != lastSource
         if lastSource != nil
-           for each edge in edgeList
+           for each edge in edgeList            //将源个每个目的节点之间的重边转换为单条带权边
                 edge.num = edge.num / totalEdges
            emit(lastSource, <pr_init, edgeList>)
+           edgeList = empty, totalEdges = 0    //重新初始化，保存下一个顶点信息
         lastSource = source
      sum = sumOf(values)  
      if dest is in edgeList
