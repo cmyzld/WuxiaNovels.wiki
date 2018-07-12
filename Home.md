@@ -13,8 +13,7 @@ map(key, value)
 {
      //分词，获得段落中所有人名
      nameSet = getNames(value)
-     //这些人名中任意两个之间都有一条边，逻辑上虽是无向图，但得按有向图表示
-     // a和b之间有边意味着存在(a, b)和(b, a)两条边
+     //这些人名中任意两个之间都有一条边，逻辑上虽是无向图，但得按有向图表示, a和b之间有边意味着存在(a, b)和(b, a)两条边
      for all pair (name1, name2) in nameSet 
          emit(<name1, name2>, 1)
 }
