@@ -10,7 +10,10 @@
 ```C
 map(key, value)
 {
-     
+     //分词，获得段落中所有人名
+     nameSet = getNames(value)
+     for all pair (name1, name2) in nameSet
+         emit(<name1, name2>, 1)
 }
 ```
 #### 四. 计算PageRank
