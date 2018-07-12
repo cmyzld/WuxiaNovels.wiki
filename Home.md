@@ -9,6 +9,8 @@
 * 输出：带边权的人物同现关系图邻接表
 ##### 1. Map节点，分析文本，输出所有的边
 ```C
+为准确获取到人名，驱动程序中读入本地的people_name_list, 并通过Configration类传递到Map节点，
+在Map节点的setup方法中获取它，初始化分词词典。
 map(key, value)
 {
      //分词，获得段落中所有人名
@@ -19,7 +21,6 @@ map(key, value)
          emit(<name1, name2>, 1)
 }
 ```
-[注] 为准确获取到人名，驱动程序中读入本地的people_name_list, 并通过Configration类传递到Map节点，在Map节点的setup方法中获取它，初始化分词词典。
 ##### 2. Combiner 
 reduce(key, value[...])
 {
