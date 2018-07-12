@@ -69,7 +69,7 @@ reduce(<source, dest>, [values])
         lastSource = source
      sum = sumOf(values)  
      if dest is in edgeList
-          edgeList[dest] += sum
+          edgeList[dest].num += sum
      else
           edgeList.insert(dest, sum)
      totalEdges = totalEdges + sum
