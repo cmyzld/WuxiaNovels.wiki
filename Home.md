@@ -65,11 +65,23 @@ reduce(<source, dest>, [values])
         if lastSource != nil
       
         lastSource = source
-               
+     sum = sumOf(values)  
 
 }
 ```
 #### 四. 计算PageRank
 
 #### 五. 社区发现
+
+```C
+for (String name: nameList)
+    DicLibrary.insert(DicLibrary.DEFAULT, name, ”nrr”, 1000);
+
+郑聪尉 2018/7/12 17:57:01
+HashSet<String> list = new HashSet<>();  #分词后的人名列表
+Result parse = DicAnalysis.parse(value);
+for (Term term: parse)
+    if (term.getNatureStr().equals("nrr"))  #自定义类型
+        list.add(term.getName());
+```
 
