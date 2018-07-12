@@ -101,6 +101,9 @@ map(key, value = <name pr [name1,w1;name2,w2;...;namen,wn]>)
     emit(name, [name1,w1;name2,w2;...;namen,wn])
 }
 ```
+##### 4. Reduce节点
+Reduce节点的输入有两种，对于一个顶点A， 一种是它所有邻接点PageRank贡献值，一种是它的邻接表；在reduce节点中，我们需要将这两种键值对进行统计，拼在一起，成为最终的输出。
+
 #### 五. 社区发现
 
 #### 六. 结果展示
