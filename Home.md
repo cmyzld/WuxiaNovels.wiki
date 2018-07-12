@@ -56,7 +56,13 @@ Wi = Ai/(A1 + A2 + ... + An)
 ```
 在得到以上所有和source关联的顶点信息之后，才能输出 *<source, [dest1, w1; dest2, w2; ...]>* 的结果
 ```C
-
+lastName = " ";
+edgeList = empty    
+totalEdges = 0;
+reduce(<source, dest>, [values])
+{
+      
+}
 ```
 #### 四. 计算PageRank
 
