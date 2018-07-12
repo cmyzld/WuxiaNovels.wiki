@@ -8,12 +8,27 @@
 * 输入：未分词的金庸小说集
 * 输出：带边权的人物同现关系图邻接表
 ```C
+1. map节点
 map(key, value)
 {
      //分词，获得段落中所有人名
      nameSet = getNames(value)
      for all pair (name1, name2) in nameSet
          emit(<name1, name2>, 1)
+}
+2. combiner
+reduce(key, value[...])
+{
+     sum = 0
+     for each val in value
+         sum = sum + val
+     emit(key, sum)
+}
+3. Patitioner
+getPartition(<name1, name2>, value, ...) 
+{
+    //按第一个名字分区，保证将第一个名字相同的划分到同一个reduce节点
+    return super.getPartition(name1, value, ...) 
 }
 ```
 #### 四. 计算PageRank
