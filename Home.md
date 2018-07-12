@@ -18,11 +18,11 @@ map(key, value)
      for all pair (name1, name2) in nameSet 
          emit(<name1, name2>, 1)
 }
-2. combiner
+2. Combiner 
 reduce(key, value[...])
 {
      sum = 0
-     for each val in value
+     for each val in value //合并同一个Map节点发出的相同key的<key, value>对，降低网络开销
          sum = sum + val
      emit(key, sum)
 }
