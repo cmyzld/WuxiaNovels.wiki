@@ -94,7 +94,7 @@ while i < time
 ##### 3. Map节点
 Map输出两种键值对，一是当前顶点对它所有邻接节点的PageRank贡献值，第二是原始的图邻接结构
 ```C
-map(key, value = <name pr name1,w1;name2,w2;...;namen,wn>)
+map(key, value = <name pr [name1,w1;name2,w2;...;namen,wn]>)
 {
     for i = 1 to n
        emit(namei, pr * wi)
