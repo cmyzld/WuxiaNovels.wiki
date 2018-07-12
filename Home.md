@@ -56,12 +56,17 @@ Wi = Ai/(A1 + A2 + ... + An)
 ```
 在得到以上所有和source关联的顶点信息之后，才能输出 *<source, [dest1, w1; dest2, w2; ...]>* 的结果
 ```C
-lastName = " ";
+lastSource = nil //初始化为一个无意义的名字
 edgeList = empty    
-totalEdges = 0;
+totalEdges = 0
 reduce(<source, dest>, [values])
 {
+     if source != lastSource
+        if lastSource != nil
       
+        lastSource = source
+               
+
 }
 ```
 #### 四. 计算PageRank
