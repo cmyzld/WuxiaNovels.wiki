@@ -162,6 +162,7 @@ map(key, <name pr_init list>)
     emit(name, list)
 }
 ```
+* Reduce接收到之后，为每个节点插入一个全局唯一的不同的Label初始值（为做到这一点，在其Driver程序中，设置reduce任务数量为1）
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
