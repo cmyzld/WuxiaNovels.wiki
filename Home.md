@@ -141,7 +141,10 @@ class Comparator{
 ```C
 Label(A) = f(Label(A1), Label(A2), ..., Label(An))
 ```
-很明显，和PageRank类似，这是一个迭代的过程。因此我们需要为每一个节点初始化一个不相同的标签，迭代直到算法收敛
+很明显，和PageRank类似，这是一个迭代的过程。因此我们需要为每一个节点初始化一个不相同的标签，迭代直到算法收敛。
+##### 2. 算法终止条件
+原算法的终止条件是每个节点的标签和它邻居最多的标签相同。我们的计划是先按迭代次数来判断终止条件，但发现几轮下来，结果已经趋于稳定了。因此就直接使用迭代次数作为终止条件。
+
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
