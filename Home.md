@@ -197,6 +197,7 @@ map(key, <src label list>)
 ```
 Map节点发射两种键值对，如果当前源节点src的label改变了，得通知所有邻接表中含有src的节点修改其邻接表中src的label，因此需要以dest作为key，<src,newLabel>作为值。第二种当然是要继续传递图结构
 * Reduce节点
+Reduce的任务只有一个，那就是更新邻接表中名字对应的Label的值
 ```C
 reduce(name, [value])
 {
