@@ -171,6 +171,8 @@ reduce(name, list)
     counter = counter + 1
 }
 ```
+###### (2) 迭代过程
+论文中指出，计算一个节点的Label依赖于其所有邻居的Label，选择数量最多的作为它的Label；但在这个问题中，单靠数量来表达不是很贴切，还应该依赖于边的权重，换句话说，边的权重决定了它与这个人的关系是否相近，一个关系更相近的人的对他影响自然也就更大。
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
