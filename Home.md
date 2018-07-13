@@ -141,7 +141,7 @@ class Comparator{
 ```C
 Label(A) = f(Label(A1), Label(A2), ..., Label(An))
 ```
-
+很明显，和PageRank类似，这是一个迭代的过程。因此我们需要为每一个节点初始化一个不相同的标签，迭代直到算法收敛
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
