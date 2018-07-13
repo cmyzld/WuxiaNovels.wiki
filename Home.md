@@ -153,6 +153,15 @@ Label(A) = f(Label(A1), Label(A2), ..., Label(An))
 (4) 对X中每个节点x，计算L(x, t) = f(L(x1, t),..., L(xm,t),L(xm+1, t-1),...L(xn, t-1))
 (5) 如果每个节点都满足终止条件，算法结束；否则，t = t + 1，回到第3步
 ```
+###### (1). 初始化
+我们用了一个初始化任务来进行标签的初始化。
+* Map节点读取预处理输出的人物共现关系图，删掉其中的PageRank初值，直接发射出去。
+```C
+map(key, <name pr_init list>)
+{
+    emit(name, list)
+}
+```
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
