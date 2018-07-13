@@ -195,8 +195,21 @@ map(key, <src label list>)
     emit(src, <newLabel list>)
 }
 ```
-Map节点发射两种键值对，如果当前源节点src的label改变了，得通知所有邻接表中含有src的节点修改其邻接表中src的label，因此需要以dest作为key，<src,newLabel>作为值。
-
+Map节点发射两种键值对，如果当前源节点src的label改变了，得通知所有邻接表中含有src的节点修改其邻接表中src的label，因此需要以dest作为key，<src,newLabel>作为值。第二种当然是要继续传递图结构
+* Reduce节点
+```C
+reduce(name, [value])
+{
+    list = empty
+    changedList = empty
+    for each item in value
+        if is edgelist   //如果是传递图结构
+             list = item
+        else
+             changedList = item  //其邻接表中需要修改label的名字
+    
+}
+```
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
