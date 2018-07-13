@@ -207,7 +207,9 @@ reduce(name, [value])
              list = item
         else
              changedList = item  //其邻接表中需要修改label的名字
-    
+   for each item in changedList
+       list[item].label = item.label //更新其在邻接表中的label
+   emit(name, list)
 }
 ```
 #### 六. 结果展示
