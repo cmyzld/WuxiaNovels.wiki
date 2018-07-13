@@ -136,6 +136,8 @@ class Comparator{
 ###### (3). 不需要reduce， 直接输出即可
 #### 五. 社区发现
 [标签传播算法 https://github.com/cmyzld/WuxiaNovels/blob/master/docs/raghavan2007.pdf](https://github.com/cmyzld/WuxiaNovels/blob/master/docs/raghavan2007.pdf)
+##### 1. 算法思想
+假设节点A有k个邻居（每个邻居都有一个标签表示它属于哪一个社区），那么A加入其最多的邻居所在的community。
 
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
