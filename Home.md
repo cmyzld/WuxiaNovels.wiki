@@ -138,6 +138,9 @@ class Comparator{
 [标签传播算法 https://github.com/cmyzld/WuxiaNovels/blob/master/docs/raghavan2007.pdf](https://github.com/cmyzld/WuxiaNovels/blob/master/docs/raghavan2007.pdf)
 ##### 1. 算法思想
 假设节点A有k个邻居（每个邻居都有一个标签表示它属于哪一个社区），那么A加入其最多的邻居所在的community。
+```C
+Label(A) = f(Label(A1), Label(A2), ..., Label(An))
+```
 
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
