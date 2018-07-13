@@ -144,7 +144,15 @@ Label(A) = f(Label(A1), Label(A2), ..., Label(An))
 很明显，和PageRank类似，这是一个迭代的过程。因此我们需要为每一个节点初始化一个不相同的标签，迭代直到算法收敛。
 ##### 2. 算法终止条件
 原算法的终止条件是每个节点的标签和它邻居最多的标签相同。我们的计划是先按迭代次数来判断终止条件，但发现几轮下来，结果已经趋于稳定了。因此就直接使用迭代次数作为终止条件。
-
+##### 3. 原算法的并行化
+我们需要在MapReduce上实现，需要考虑如何将它并行化的问题。原算法如下：
+```C
+(1) 初始化每个节点分配一个不同的Label
+(2) t = 1
+(3) X = {v}, 并随机打乱节点顺序
+(4) 对X中每个节点x，计算L(x, t) = f(L(x1, t),..., L(xm,t),L(xm+1, t-1),...L(xn, t-1))
+(5) 如果每个节点都满足终止条件，算法结束；否则，t = t + 1，回到第3步
+```
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
