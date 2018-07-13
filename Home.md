@@ -135,6 +135,7 @@ class Comparator{
 ```
 ###### (3). 不需要reduce， 直接输出即可
 #### 五. 社区发现
+[标签传播算法 https://github.com/cmyzld/WuxiaNovels/blob/master/docs/raghavan2007.pdf](https://github.com/cmyzld/WuxiaNovels/blob/master/docs/raghavan2007.pdf)
 
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
