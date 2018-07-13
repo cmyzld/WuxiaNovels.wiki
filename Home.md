@@ -150,7 +150,7 @@ Label(A) = f(Label(A1), Label(A2), ..., Label(An))
 (1) 初始化每个节点分配一个不同的Label
 (2) t = 1
 (3) X = {v}, 并随机打乱节点顺序
-(4) 对X中每个节点x，计算L(x, t) = f(L(x1, t),..., L(xm,t),L(xm+1, t-1),...L(xn, t-1))
+(4) 对X中每个节点x，计算L(x, t) = f(x, L(x1, t),..., L(xm,t),L(xm+1, t-1),...L(xn, t-1))
 (5) 如果每个节点都满足终止条件，算法结束；否则，t = t + 1，回到第3步
 ```
 ###### (1). 初始化
@@ -172,7 +172,18 @@ reduce(name, list)
 }
 ```
 ###### (2) 迭代过程
-论文中指出，计算一个节点的Label依赖于其所有邻居的Label，选择数量最多的作为它的Label；但在这个问题中，单靠数量来表达不是很贴切，还应该依赖于边的权重，换句话说，边的权重决定了它与这个人的关系是否相近，一个关系更相近的人的对他影响自然也就更大。
+论文中指出，计算一个节点的Label依赖于其所有邻居的Label，选择数量最多的作为它的Label；但在这个问题中，单靠数量来表达不是很贴切，还应该依赖于边的权重，换句话说，边的权重决定了它与这个人的关系是否相近，一个关系更相近的人的对他影响自然也就更大。因此，
+```C
+设A有邻居集合{Ai}, 它们的label分别是Li, 边(A, Ai)的权重分别为Wi
+W[] = 0
+for each Li in {L}
+    for each Aj in {A}
+        if Aj.label = Li
+           W[Li] = W[Li] + Wj
+
+```
+
+
 #### 六. 结果展示
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/1.png)
 ![](https://github.com/cmyzld/WuxiaNovels/blob/master/screenshot/2.png)
